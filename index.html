@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, My Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="sparkle-layer" aria-hidden="true"></div>
+
+    <header class="hero" id="top">
+      <nav class="nav glass-card">
+        <a class="brand" href="#top">Her Birthday</a>
+        <div class="nav-links" aria-label="Page sections">
+          <a href="#memories">Memories</a>
+          <a href="#videos">Videos</a>
+          <a href="#letters">Letters</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A little website for the girl who makes ordinary days feel cinematic</p>
+          <h1>Happy Birthday, <span contenteditable="true" aria-label="Edit her name">My Love</span></h1>
+          <p class="hero-text">Replace the placeholders with her photos, videos, and your own tiny love notes. Every button, card, cake, letter, and floating heart is animated for a premium birthday reveal.</p>
+          <div class="hero-actions">
+            <button class="btn primary" data-open-letter="letter-1">Open your first surprise</button>
+            <a class="btn ghost" href="#memories">See our memories</a>
+          </div>
+        </div>
+
+        <div class="cake-stage glass-card" aria-label="Animated birthday cake">
+          <div class="cake-topper">make a wish ✨</div>
+          <div class="cake">
+            <div class="flame"></div>
+            <div class="candle"></div>
+            <div class="icing"></div>
+            <div class="tier tier-one"></div>
+            <div class="tier tier-two"></div>
+            <div class="plate"></div>
+          </div>
+          <button class="btn tiny" id="wishButton">Blow candles</button>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section intro glass-card">
+        <p class="script">For your birthday</p>
+        <h2>You deserve a day that feels soft, magical, and completely yours.</h2>
+        <p>Use this section for a personal message: the way she laughs, the way she makes everything lighter, and the dreams you cannot wait to celebrate together.</p>
+      </section>
+
+      <section class="section" id="memories">
+        <div class="section-heading">
+          <p class="eyebrow">Polaroid gallery</p>
+          <h2>Our prettiest little memories</h2>
+          <p>Add your photos in the <code>assets/photos</code> folder, then update each image path in <code>index.html</code>.</p>
+        </div>
+        <div class="polaroid-grid">
+          <figure class="polaroid tilt-left">
+            <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?auto=format&fit=crop&w=900&q=80" alt="Couple memory placeholder" />
+            <figcaption>the day everything felt golden</figcaption>
+          </figure>
+          <figure class="polaroid tilt-right">
+            <img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=900&q=80" alt="Romantic flowers placeholder" />
+            <figcaption>your smile, my favorite view</figcaption>
+          </figure>
+          <figure class="polaroid tilt-left">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80" alt="Sweet date placeholder" />
+            <figcaption>little dates, huge happiness</figcaption>
+          </figure>
+          <figure class="polaroid tilt-right">
+            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=900&q=80" alt="Heart lights placeholder" />
+            <figcaption>more memories loading...</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section videos glass-card" id="videos">
+        <div class="section-heading">
+          <p class="eyebrow">Video moments</p>
+          <h2>Places for birthday videos</h2>
+          <p>Drop video files into <code>assets/videos</code> and replace the sample poster or source paths.</p>
+        </div>
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-placeholder">
+              <span>▶</span>
+              <p>Birthday montage video</p>
+            </div>
+          </article>
+          <article class="video-card">
+            <div class="video-placeholder second">
+              <span>♡</span>
+              <p>A message from you</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="letters">
+        <div class="section-heading">
+          <p class="eyebrow">Click the envelopes</p>
+          <h2>Cute letters she can open</h2>
+        </div>
+        <div class="letter-grid">
+          <button class="letter-card" data-open-letter="letter-1"><span>💌</span>When you miss me</button>
+          <button class="letter-card" data-open-letter="letter-2"><span>🌙</span>A tiny midnight note</button>
+          <button class="letter-card" data-open-letter="letter-3"><span>🎀</span>Birthday promise</button>
+        </div>
+      </section>
+
+      <section class="section finale glass-card">
+        <p class="script">One more thing...</p>
+        <h2>You are my favorite celebration.</h2>
+        <button class="btn primary" id="confettiButton">Make it sparkle</button>
+      </section>
+    </main>
+
+    <dialog class="letter-modal" id="letterModal">
+      <button class="close-modal" aria-label="Close letter">×</button>
+      <p class="script" id="letterTitle">My love</p>
+      <p id="letterText"></p>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
